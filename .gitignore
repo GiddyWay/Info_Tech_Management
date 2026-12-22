@@ -1,0 +1,7 @@
+# Private reference materials used in this chat
+/attachments/
+
+# Temporary previews and local build files
+/.pr5_build-*/
+/tmp/
+__pycache__/
